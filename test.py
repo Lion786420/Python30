@@ -1,8 +1,5 @@
-movie_list=[("Shawshank",1986)]
-movie_name=input("Enter new movie name: ")
-movie_release=input("Enter movie release year: ")
-new_movie=(movie_name,movie_release)
-movie_list.append(new_movie)
-print(movie_list)
-remove=int(input("Which index do u wanna remove: "))
-print(movie_list.pop(remove))
+numbers_list=[1,2,3,4,5]
+string_numbers_list=[]
+for number in numbers_list:
+    string_numbers_list.append(str(number))
+print("| ".join(string_numbers_list))
