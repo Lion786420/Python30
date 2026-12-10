@@ -1,5 +1,2 @@
-numbers_list=[1,2,3,4,5]
-string_numbers_list=[]
-for number in numbers_list:
-    string_numbers_list.append(str(number))
-print("| ".join(string_numbers_list))
+student_name,student_id,(student_major,student_minor)=("John Smith", 11743, ("Computer Science", "Mathematics"))
+print(f"{student_name} whose student id is {student_id} majors in {student_major} and minors in {student_minor}")
